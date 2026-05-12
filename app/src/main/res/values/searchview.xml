@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="CustomSearchViewStyle" parent="Widget.AppCompat.SearchView">
+        <!-- Other SearchView customizations -->
+        <item name="android:editTextColor">@color/white</item>
+    </style>
+</resources>
